@@ -2,58 +2,51 @@
   <article class="post_content abouttest">
 
     <header class="abouttest-hero">
+      <div class="abouttest-hero-text">
       <h1 class="abouttest-hero-name">Cloud &amp; DevOps Consulting</h1>
-      <p class="abouttest-hero-role">SystemsGoLive is an independent consultancy run by Mickael Asghar, with 15+ years in infrastructure.</p>
-      <p class="abouttest-hero-tagline">Cloud migrations, automation, reliability, security and cost control for SaaS companies and software agencies, without putting production at risk.</p>
-      <p class="abouttest-hero-tagline">Agreed scope and budget, and you work directly with me from start to handover.</p>
+      <p class="abouttest-hero-role">I help SaaS businesses and software agencies migrate, automate, secure and optimise their cloud infrastructure, without putting production at risk.</p>
+      <p class="abouttest-hero-tagline">SystemsGoLive is an independent consultancy run by Mickael Asghar, with over 15 years of infrastructure experience.</p>
+      <p class="abouttest-hero-tagline">Focused projects with agreed outcomes, scope and budget. You work directly with me, from assessment to handover.</p>
       <div class="abouttest-cta-actions abouttest-hero-actions">
         <a href="/contact/" class="button abouttest-cta-button">Discuss a project</a>
         <a href="/services/" class="button button_translucent abouttest-cta-button">Explore services</a>
       </div>
+      </div>
+      <div class="abouttest-photo-wrap">
+        <img src="/images/mickael-pic-45.png" alt="Mickael Asghar" class="abouttest-photo" width="345" height="345">
+      </div>
     </header>
 
-    <div class="abouttest-intro">
-      <div>
-        <h2 class="abouttest-section-title">Selected Project Experience</h2>
-        <p class="abouttest-about-text abouttest-experience-intro">Selected projects delivered during my previous engineering and consulting roles.</p>
-        <div class="abouttest-timeline">
+    <section class="abouttest-experience">
+      <h2 class="abouttest-section-title">Selected Project Experience</h2>
+      <p class="abouttest-about-text abouttest-experience-intro">Delivered during my previous engineering and consulting roles, before SystemsGoLive.</p>
+      <div class="abouttest-timeline">
 
-          <div class="abouttest-timeline-entry">
-            <div class="abouttest-timeline-role">Azure migration of a regulated Social Care SaaS platform</div>
-            <div class="abouttest-timeline-company">Quality Compliance Systems (QCS) · Cloud DevOps Engineer</div>
-            <p class="abouttest-timeline-desc"><strong>Challenge:</strong> A regulated UK SaaS platform with 850+ tenant schemas on 12 self-managed MySQL servers in private hosting, serving ~60k weekly users and 50M+ requests a week.</p>
-            <p class="abouttest-timeline-desc"><strong>Delivered:</strong> Migration to Azure UK South, with the platform built as code in Bicep and Ansible, CI/CD pipelines, Cloudflare, monitoring and certificate automation.</p>
-            <p class="abouttest-timeline-desc"><strong>Outcome:</strong> All tenants consolidated into 5 highly available Azure Database for MySQL instances with no data loss at cutover. Deployments cut from ~30 to ~5 minutes.</p>
-            <p class="abouttest-timeline-desc"><a href="/post/migrating-regulated-uk-care-management-saas-platform-to-azure/">Read the case study</a></p>
-          </div>
-
-          <div class="abouttest-timeline-entry">
-            <div class="abouttest-timeline-role">Highly available AWS platform and cost reduction</div>
-            <div class="abouttest-timeline-company">Experis · Cloud DevOps Engineer</div>
-            <p class="abouttest-timeline-desc"><strong>Challenge:</strong> An application platform that needed to stay available under load, with secure access controls, automated releases and infrastructure costs kept under control.</p>
-            <p class="abouttest-timeline-desc"><strong>Delivered:</strong> A 3-tier AWS architecture (Auto Scaling, ELB, Route 53, multi-AZ RDS) provisioned with Terraform and secured with IAM roles, security groups and VPC segmentation, plus GitHub Actions CI/CD and a centralised AWS Backup strategy.</p>
-            <p class="abouttest-timeline-desc"><strong>Outcome:</strong> Infrastructure spend cut by ~15% through rightsizing, removing idle resources and CloudWatch cost alerting.</p>
-          </div>
-
-          <div class="abouttest-timeline-entry">
-            <div class="abouttest-timeline-role">Consulting delivery for enterprise clients</div>
-            <div class="abouttest-timeline-company">Altran / Capgemini Engineering · Infrastructure &amp; Network Consultant Engineer</div>
-            <p class="abouttest-timeline-desc">Client-facing infrastructure and network engineering projects for major enterprises, including Vodafone, Airbus, ENGIE, SFR, Bouygues Telecom and BNP Paribas.</p>
-          </div>
-
+        <div class="abouttest-timeline-entry">
+          <div class="abouttest-timeline-role">Azure Migration of a Regulated SaaS Platform</div>
+          <div class="abouttest-timeline-company">Quality Compliance Systems (QCS) · Cloud DevOps Engineer · UK</div>
+          <p class="abouttest-timeline-desc"><strong>Challenge:</strong> Migrate a UK Social Care SaaS platform (850+ tenant schemas, 50M+ requests a week) from private hosting to Azure.</p>
+          <p class="abouttest-timeline-desc"><strong>Delivered:</strong> Highly available Azure infrastructure built as code with Bicep and Ansible, automated deployments and monitoring.</p>
+          <p class="abouttest-timeline-desc"><strong>Outcome:</strong> 12 self-managed MySQL servers consolidated into 5 highly available Azure Database for MySQL instances, with no data loss at cutover. Deployments cut from ~30 to ~5 minutes.</p>
+          <p class="abouttest-timeline-desc"><a href="/post/migrating-regulated-uk-care-management-saas-platform-to-azure/">Read the case study</a></p>
         </div>
 
-        <h2 class="abouttest-section-title abouttest-section-title-spaced">About me</h2>
-        <p class="abouttest-about-text">I have more than 15 years of experience in infrastructure engineering and consulting, from enterprise programmes at Capgemini to production SaaS platforms in regulated sectors such as Social Care.</p>
-        <p class="abouttest-about-text">Through SystemsGoLive, I work directly with businesses on defined projects. I find the real cause of their infrastructure problems, put practical solutions in place and leave their team able to run them.</p>
-        <p class="abouttest-about-text">I also write about real infrastructure work: what I did, what failed and what I would change next time.</p>
-        <p class="abouttest-about-text">I live in Somerset, near Bristol and Bath. I was born and grew up in France, and I like working with people from different technical and cultural backgrounds. Outside work, I spend time with my family, listen to podcasts and read.</p>
-      </div>
+        <div class="abouttest-timeline-entry">
+          <div class="abouttest-timeline-role">AWS Infrastructure and Cost Optimisation</div>
+          <div class="abouttest-timeline-company">Experis · Cloud DevOps Engineer · UK</div>
+          <p class="abouttest-timeline-desc"><strong>Challenge:</strong> Keep an application platform available under load, secure and within budget.</p>
+          <p class="abouttest-timeline-desc"><strong>Delivered:</strong> A multi-AZ, 3-tier AWS architecture provisioned with Terraform, IAM and VPC security controls, GitHub Actions CI/CD and centralised AWS Backup.</p>
+          <p class="abouttest-timeline-desc"><strong>Outcome:</strong> Infrastructure spend cut by ~15% through rightsizing, removing idle resources and CloudWatch cost alerting.</p>
+        </div>
 
-      <div class="abouttest-photo-wrap">
-        <img src="/images/mickael-pic-45.png" alt="Mickael Asghar" class="abouttest-photo">
+        <div class="abouttest-timeline-entry">
+          <div class="abouttest-timeline-role">Enterprise Infrastructure Consulting</div>
+          <div class="abouttest-timeline-company">Altran / Capgemini Engineering · Senior Infrastructure &amp; Network Consultant · France and UK</div>
+          <p class="abouttest-timeline-desc">Client-facing infrastructure and network engineering projects for enterprises in telecoms, energy and aerospace, including Vodafone, Airbus, ENGIE, SFR, Bouygues Telecom and BNP Paribas.</p>
+        </div>
+
       </div>
-    </div>
+    </section>
 
     <section class="abouttest-recommendation-section">
       <h2 class="abouttest-section-title">Professional recommendation</h2>
@@ -65,6 +58,46 @@
           <a href="https://www.linkedin.com/in/m-asghar/details/recommendations/" target="_blank" rel="noopener noreferrer">Read full recommendation on LinkedIn</a>
         </figcaption>
       </figure>
+    </section>
+
+    <section class="abouttest-about">
+      <h2 class="abouttest-section-title">About me</h2>
+      <p class="abouttest-about-text">I'm Mickael. My experience runs from enterprise infrastructure programmes in telecoms, energy, aerospace and automotive to production SaaS platforms in regulated sectors such as Social Care. I focus on finding the real cause of a problem and leaving your team able to run the solution without me.</p>
+      <p class="abouttest-about-text">I was born and grew up in France, and now live in Somerset, near Bristol and Bath, with my family. I enjoy working with people from different technical and cultural backgrounds.</p>
+    </section>
+
+    <section class="abouttest-background">
+      <div class="abouttest-section-header">
+        <h2 class="abouttest-section-title">Qualifications and Technical Expertise</h2>
+      </div>
+      <div class="abouttest-grid">
+
+        <article class="abouttest-card">
+          <h3 class="abouttest-card-title">Education and Certifications</h3>
+          <ul class="abouttest-checklist">
+            <li>Master's in Network Architecture and Security, ESIGELEC, France (2010)</li>
+            <li>Certified Kubernetes Application Developer, The Linux Foundation (2023)</li>
+            <li>HashiCorp Certified Terraform Associate (003), HashiCorp (2023)</li>
+            <li>AWS Certified Solutions Architect Associate, AWS (2021)</li>
+            <li>ITIL Foundation, BCS, The Chartered Institute for IT (2017)</li>
+            <li>PRINCE2 Foundation, APMG International (2016)</li>
+          </ul>
+        </article>
+
+        <article class="abouttest-card">
+          <h3 class="abouttest-card-title">Technical Expertise</h3>
+          <ul class="abouttest-checklist">
+            <li><strong>Cloud:</strong> AWS, Azure</li>
+            <li><strong>Infrastructure Automation:</strong> Terraform, Bicep, Ansible, Python, Bash</li>
+            <li><strong>Containers and CI/CD:</strong> Docker, Kubernetes (EKS), GitHub Actions, Jenkins, Bitbucket Pipelines</li>
+            <li><strong>Networking and Security:</strong> TCP/IP, DNS, SSL/TLS, Cloudflare, OpenLDAP, SSO, OpenID Connect, Auth0</li>
+            <li><strong>Observability:</strong> CloudWatch, Grafana, Prometheus, Application Insights</li>
+            <li><strong>Systems and Databases:</strong> Linux, MySQL, PostgreSQL, Redis</li>
+          </ul>
+        </article>
+
+      </div>
+      <p class="abouttest-about-text abouttest-languages"><strong>Languages:</strong> French (native), English (fluent), Urdu (fluent), Spanish (conversational).</p>
     </section>
 
     <section class="abouttest-writing">
@@ -86,66 +119,9 @@
       <p class="abouttest-writing-all"><a href="/blog/">All articles</a></p>
     </section>
 
-    <section class="abouttest-background">
-      <div class="abouttest-section-header">
-        <h2 class="abouttest-section-title">Background</h2>
-      </div>
-      <div class="abouttest-grid">
-
-        <article class="abouttest-card">
-          <h3 class="abouttest-card-title">Education &amp; Certifications</h3>
-          <ul class="abouttest-checklist">
-            <li>Master's in Network Architecture and Security, ESIGELEC, France (2010)</li>
-            <li>Certified Kubernetes Application Developer, The Linux Foundation (2023)</li>
-            <li>HashiCorp Certified Terraform Associate (003), HashiCorp (2023)</li>
-            <li>AWS Certified Solutions Architect Associate, AWS (2021)</li>
-            <li>ITIL Foundation, BCS, The Chartered Institute for IT (2017)</li>
-            <li>PRINCE2 Foundation, APMG International (2016)</li>
-          </ul>
-        </article>
-
-        <article class="abouttest-card">
-          <h3 class="abouttest-card-title">Technical Expertise</h3>
-          <ul class="abouttest-checklist">
-            <li><strong>Cloud &amp; Infrastructure:</strong> AWS, Azure</li>
-            <li><strong>IaC &amp; Config Management:</strong> Terraform, Azure Bicep, Ansible</li>
-            <li><strong>Containers &amp; Orchestration:</strong> Docker, Kubernetes, EKS</li>
-            <li><strong>Programming &amp; Scripting:</strong> Python, Bash</li>
-            <li><strong>CI/CD:</strong> GitHub Actions, Jenkins, Bitbucket Pipelines</li>
-            <li><strong>Networking &amp; Security:</strong> TCP/IP, DNS, SSL/TLS, Cloudflare</li>
-            <li><strong>Monitoring &amp; Observability:</strong> CloudWatch, Grafana, Prometheus, Application Insights</li>
-            <li><strong>Identity &amp; Access:</strong> OpenLDAP, SSO, OpenID Connect, Auth0</li>
-            <li><strong>Databases &amp; Caching:</strong> Redis, MySQL, PostgreSQL</li>
-          </ul>
-        </article>
-
-        <article class="abouttest-card">
-          <h3 class="abouttest-card-title">Languages</h3>
-          <ul class="abouttest-checklist">
-            <li>French (Native)</li>
-            <li>English (Fluent)</li>
-            <li>Urdu (Fluent)</li>
-            <li>Spanish (Conversational)</li>
-          </ul>
-        </article>
-
-        <article class="abouttest-card">
-          <h3 class="abouttest-card-title">Sector Experience</h3>
-          <ul class="abouttest-checklist">
-            <li>Automotive</li>
-            <li>Energy</li>
-            <li>Telecom</li>
-            <li>Aerospace</li>
-            <li>Social Care</li>
-          </ul>
-        </article>
-
-      </div>
-    </section>
-
     <section class="abouttest-consulting-cta">
-      <h2 class="abouttest-section-title">Have a cloud or DevOps project in mind?</h2>
-      <p class="abouttest-about-text">Book a 15-minute intro call or send an enquiry. Tell me what you are dealing with, and I will tell you honestly whether a defined project can help.</p>
+      <h2 class="abouttest-section-title">Have a cloud or DevOps challenge?</h2>
+      <p class="abouttest-about-text">Book a 15-minute introductory call to discuss your requirements and explore how I can help.</p>
       <div class="abouttest-cta-actions">
         <a href="/contact/" class="button abouttest-cta-button">Discuss a project</a>
         <a href="https://cal.com/mickael-asghar/15min" class="button button_translucent abouttest-cta-button" target="_blank" rel="noopener">Book an intro call</a>
@@ -165,7 +141,7 @@
   color: var(--header-text);
 }
 .abouttest-hero-role {
-  max-width: 48rem;
+  max-width: 52rem;
   text-wrap: balance;
   margin: 0 0 0.35rem;
   font-size: 1.3rem;
@@ -173,7 +149,8 @@
   color: var(--theme);
 }
 .abouttest-hero-tagline {
-  max-width: 42rem;
+  max-width: 62rem;
+  text-wrap: pretty;
   font-size: 1.1rem;
   color: var(--text);
   line-height: 1.7;
@@ -195,24 +172,22 @@
 .abouttest-hero-actions {
   margin-top: 1.25rem;
 }
-.abouttest-intro {
+.abouttest-hero {
   display: grid;
-  grid-template-columns: 4fr 3fr;
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 3rem;
-  align-items: start;
-  margin-top: 2.5rem;
-}
-.abouttest-photo-wrap {
-  position: sticky;
-  top: 2rem;
+  align-items: center;
 }
 .abouttest-photo {
   display: block;
-  width: 100%;
-  max-width: 345px;
-  margin-left: auto;
-  border-radius: 8px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
   object-fit: cover;
+}
+.abouttest-about {
+  margin-top: 3.5rem;
+  max-width: 62rem;
 }
 .abouttest-section-title {
   font-size: 1.3rem;
@@ -228,6 +203,7 @@
   color: var(--text);
 }
 .abouttest-timeline {
+  max-width: 60rem;
   position: relative;
   padding-left: 2rem;
 }
@@ -273,13 +249,14 @@
   color: var(--theme);
   margin: 0.15rem 0 0.5rem;
 }
-.abouttest-timeline-desc {
+.post_content .abouttest-timeline-desc {
   margin: 0;
+  padding: 0;
   color: var(--text);
   line-height: 1.6;
   font-size: 0.95rem;
 }
-.abouttest-timeline-desc + .abouttest-timeline-desc {
+.post_content .abouttest-timeline-desc + .abouttest-timeline-desc {
   margin-top: 0.4rem;
 }
 .abouttest-timeline-desc strong {
@@ -287,6 +264,12 @@
 }
 .abouttest-background {
   margin-top: 3.5rem;
+}
+.abouttest-experience {
+  margin-top: 2.5rem;
+}
+.post_content .abouttest-languages {
+  margin: 1.25rem 0 0;
 }
 .abouttest-consulting-cta {
   margin-top: 3.5rem;
@@ -305,6 +288,7 @@
   margin-bottom: 1.25rem;
 }
 .post_content .abouttest-experience-intro {
+  margin-top: 0;
   margin-bottom: 1.5rem;
 }
 .abouttest-cta-button {
@@ -430,11 +414,19 @@ a.abouttest-writing-card {
   }
 }
 @media (max-width: 42rem) {
-  .abouttest-intro {
+  .abouttest-hero {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
   .abouttest-photo-wrap {
-    position: static;
+    order: -1;
+  }
+  .abouttest-photo {
+    width: 140px;
+    height: 140px;
+  }
+  .abouttest-hero-role {
+    font-size: 1.15rem;
   }
   .abouttest-grid {
     grid-template-columns: 1fr;
